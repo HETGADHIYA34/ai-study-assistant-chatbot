@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Runtime / user uploaded data
+data/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test & tool caches
+.pytest_cache/
+.hypothesis/
+
+# Virtual environments
+.venv/
+venv/
+
+# OS files
+.DS_Store
